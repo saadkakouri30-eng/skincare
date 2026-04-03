@@ -14,28 +14,53 @@
 
 <body>
   <header>
+    <div class="black">
+      <a href="">Click and Collect is now available. Complimentary shipping over $400.</a>
+    </div>
     <div class="container">
       <div class="header-wrapper">
         <div class="left-side">
-          <div>
+          <div class="nav-menu" id="navMenu">
             <ul>
-              <a href="">
-                <li>Shop</li>
-              </a>
-              <a href="">
-                <li>About Us</li>
-              </a>
-              <a href="">
-                <li>Journal</li>
-              </a>
-              <a href="">
-                <li>Stores</li>
-              </a>
+              <li>
+                <a href="#">Shop</a>
+                <button><img src="./images/images-header/chevron-right.png" alt=""></button>
+                <ul class="shop-all">
+                  <li><a href="#">Shop all </a></li>
+                  <li><a href="#">Cleanse </a></li>
+                  <li><a href="#">Exfoliate</a></li>
+                  <li><a href="#">Treat & Masque</a></li>
+                  <li><a href="#">Tone</a></li>
+                  <li><a href="#">Hydrate</a></li>
+                  <li><a href="#">Eyes & Lips</a></li>
+                  <li><a href="#">Sun Care</a></li>
+                  <li><a href="#">Shave</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#">About Us</a>
+                <button><img src="./images/images-header/chevron-right.png" alt=""></button>
+              </li>
+              <li>
+                <a href="#">Journal</a>
+                <button><img src="./images/images-header/chevron-right.png" alt=""></button>
+              </li>
+              <li>
+                <a href="#">Stores</a>
+                <button><img src="./images/images-header/chevron-right.png" alt=""></button>
+              </li>
+              <li class="hidden"><a href="">Login in </a></li>
+              <li class="hidden"><a href="">Costumer Service</a></li>
+              <li class="hidden"><a href="">Language</a></li>
             </ul>
           </div>
           <div class="two-btn">
-            <button><img src="./images/images-header/List.png" alt=""></button>
-            <button><img src="./images/images-header/MagnifyingGlass.png" alt=""></button>
+            <button id="burgerBtn" class="burger-btn">
+              <img src="./images/images-header/List.png" alt="">
+            </button>
+            <button>
+              <img src="./images/images-header/MagnifyingGlass.png" alt="">
+            </button>
           </div>
         </div>
         <div class="middle-side">
@@ -444,7 +469,7 @@
             <li><a href="">Privacy policy</a></li>
             <li><a href="">Cancellation policy</a></li>
             <li><a href="">Terms of service</a></li>
-            <li><a href="">Refund/Return Policy</a></li>
+            <li class="refund"><a href="">Refund/Return Policy</a></li>
           </ul>
         </div>
       </div>
